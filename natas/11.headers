@@ -1,0 +1,7 @@
+GET / HTTP/1.1
+Host: natas11.natas.labs.overthewire.org
+Authorization: Basic bmF0YXMxMTpVSmRxa0sxcFR1NlZMdDlVSFdBZ1JaejZzVlVaM2xFaw==
+User-Agent: netcat :p
+Accept: */*
+Cookie: data=HmYkBwozJw4WNyAAFyB1VUc9MhxHaHUNAic4Awo2dVVHMWdfVXRnCUcY%3D
+

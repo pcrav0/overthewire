@@ -1,0 +1,23 @@
+[times]
+median_times = [ 4.8455376625061035, 4.476243615150452, 4.277324199676514, 4.23179692029953, 4.166420364379883, 4.152333219846089, 4.114971399307251, 4.112581849098206,]
+users_count = 4
+
+[users]
+stages = [ [ "n", "u",], [ "na", "us",], [ "nat", "use",], [ "nata", "user",], [ "natas", "user1", "user2", "user3",], [ "natas1", "user1", "user2", "user3",], [ "natas18", "user1", "user2", "user3",], [ "user1", "user3", "user2", "natas18",],]
+final = [ "natas18", "user1", "user2", "user3",]
+
+[pass.natas18]
+stages = [ [ "6",], [ "6O",], [ "6OG",], [ "6OG1",], [ "6OG1P",], [ "6OG1Pb",], [ "6OG1PbK",], [ "6OG1PbKd",], [ "6OG1PbKdV",], [ "6OG1PbKdVj",], [ "6OG1PbKdVjy",], [ "6OG1PbKdVjyB",], [ "6OG1PbKdVjyBl",], [ "6OG1PbKdVjyBlp",], [ "6OG1PbKdVjyBlpx",], [ "6OG1PbKdVjyBlpxg",], [ "6OG1PbKdVjyBlpxgD",], [ "6OG1PbKdVjyBlpxgD4",], [ "6OG1PbKdVjyBlpxgD4D",], [ "6OG1PbKdVjyBlpxgD4DD",], [ "6OG1PbKdVjyBlpxgD4DDb",], [ "6OG1PbKdVjyBlpxgD4DDbR",], [ "6OG1PbKdVjyBlpxgD4DDbRG",], [ "6OG1PbKdVjyBlpxgD4DDbRG6",], [ "6OG1PbKdVjyBlpxgD4DDbRG6Z",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZL",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLl",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLlC",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLlCG",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLlCGg",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLlCGgC",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLlCGgCJ",], [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLlCGgCJ",],]
+final = [ "6OG1PbKdVjyBlpxgD4DDbRG6ZLlCGgCJ",]
+
+[pass.user1]
+stages = [ [ "0",], [ "0x",], [ "0xj",], [ "0xjs",], [ "0xjsN",], [ "0xjsNN",], [ "0xjsNNj",], [ "0xjsNNjG",], [ "0xjsNNjGv",], [ "0xjsNNjGvH",], [ "0xjsNNjGvHk",], [ "0xjsNNjGvHkb",], [ "0xjsNNjGvHkb7",], [ "0xjsNNjGvHkb7p",], [ "0xjsNNjGvHkb7pw",], [ "0xjsNNjGvHkb7pwg",], [ "0xjsNNjGvHkb7pwgC",], [ "0xjsNNjGvHkb7pwgC6",], [ "0xjsNNjGvHkb7pwgC6P",], [ "0xjsNNjGvHkb7pwgC6Pr",], [ "0xjsNNjGvHkb7pwgC6PrA",], [ "0xjsNNjGvHkb7pwgC6PrAy",], [ "0xjsNNjGvHkb7pwgC6PrAyL",], [ "0xjsNNjGvHkb7pwgC6PrAyLN",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0p",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0pY",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0pYC",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0pYCq",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0pYCqH",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0pYCqHd",], [ "0xjsNNjGvHkb7pwgC6PrAyLNT0pYCqHd",],]
+final = [ "0xjsNNjGvHkb7pwgC6PrAyLNT0pYCqHd",]
+
+[pass.user2]
+stages = [ [ "M",], [ "Me",], [ "MeY",], [ "MeYd",], [ "MeYdu",], [ "MeYdu6",], [ "MeYdu6M",], [ "MeYdu6Mb",], [ "MeYdu6Mbj",], [ "MeYdu6Mbje",], [ "MeYdu6Mbjew",], [ "MeYdu6Mbjewq",], [ "MeYdu6Mbjewqc",], [ "MeYdu6Mbjewqco",], [ "MeYdu6Mbjewqcok",], [ "MeYdu6MbjewqcokG",], [ "MeYdu6MbjewqcokG0",], [ "MeYdu6MbjewqcokG0k",], [ "MeYdu6MbjewqcokG0kD",], [ "MeYdu6MbjewqcokG0kD4",], [ "MeYdu6MbjewqcokG0kD4L",], [ "MeYdu6MbjewqcokG0kD4Lr",], [ "MeYdu6MbjewqcokG0kD4LrS",], [ "MeYdu6MbjewqcokG0kD4LrSs",], [ "MeYdu6MbjewqcokG0kD4LrSsU",], [ "MeYdu6MbjewqcokG0kD4LrSsUZ",], [ "MeYdu6MbjewqcokG0kD4LrSsUZt",], [ "MeYdu6MbjewqcokG0kD4LrSsUZtf",], [ "MeYdu6MbjewqcokG0kD4LrSsUZtfx",], [ "MeYdu6MbjewqcokG0kD4LrSsUZtfxO",], [ "MeYdu6MbjewqcokG0kD4LrSsUZtfxOQ",], [ "MeYdu6MbjewqcokG0kD4LrSsUZtfxOQ2",], [ "MeYdu6MbjewqcokG0kD4LrSsUZtfxOQ2",],]
+final = [ "MeYdu6MbjewqcokG0kD4LrSsUZtfxOQ2",]
+
+[pass.user3]
+stages = [ [ "V",], [ "VO",], [ "VOF",], [ "VOFW",], [ "VOFWy",], [ "VOFWy9",], [ "VOFWy9n",], [ "VOFWy9nH",], [ "VOFWy9nHX",], [ "VOFWy9nHX9",], [ "VOFWy9nHX9W",], [ "VOFWy9nHX9WU",], [ "VOFWy9nHX9WUM",], [ "VOFWy9nHX9WUMo",], [ "VOFWy9nHX9WUMo9",], [ "VOFWy9nHX9WUMo9E",], [ "VOFWy9nHX9WUMo9Ei",], [ "VOFWy9nHX9WUMo9Ei9",], [ "VOFWy9nHX9WUMo9Ei9W",], [ "VOFWy9nHX9WUMo9Ei9WV",], [ "VOFWy9nHX9WUMo9Ei9WVK",], [ "VOFWy9nHX9WUMo9Ei9WVKh",], [ "VOFWy9nHX9WUMo9Ei9WVKh8",], [ "VOFWy9nHX9WUMo9Ei9WVKh8x",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xL",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1m",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1mr",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1mrH",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1mrHK",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1mrHKD",], [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1mrHKD",],]
+final = [ "VOFWy9nHX9WUMo9Ei9WVKh8xLP1mrHKD",]
